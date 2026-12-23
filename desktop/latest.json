@@ -1,23 +1,19 @@
 {
-  "version": "0.12.1",
-  "notes": "Versi uji (pre-release).\n\n**Perbaikan YouTube Desktop**\n- **Login YouTube langsung jalan:** OAuth client Desktop sekarang ikut ditanam saat build, tidak perlu lagi menaruh file konfigurasi manual di komputer pengguna.\n- **Tidak perlu login ulang tiap 1 jam atau saat buka ulang app:** memakai refresh token yang disimpan aman di keychain OS, otomatis pulih saat aplikasi dibuka dan otomatis perbarui token di latar belakang selama LIVE berlangsung.\n- **Tidak lagi macet di spinner:** gagal login atau batal di browser sekarang mengembalikan tombol dan menampilkan penyebab error yang jelas.\n\n**Perbaikan QA & tampilan**\n- Perbaikan layout, fokus popover, navigasi kembali, dan validasi sumber dari PR #3.\n\n**Catatan**\n- Update aplikasi di **HP dan PC** ke 0.12.1. Link OBS tidak perlu dipasang ulang.\n- Membuka pertama kali di Mac: kalau muncul \"Apple could not verify…\", tekan Done, lalu System Settings → Privacy & Security → Open Anyway.\n- Windows dan Linux dibangun dari macOS dan belum dicoba dijalankan langsung.",
-  "pub_date": "2026-12-19T18:24:05.965Z",
+  "version": "0.12.2",
+  "notes": "ci(release): fix macOS tauri signer sign env/flag conflict and artifact path",
+  "pub_date": "2026-12-23T14:35:17.075Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTajBRVWg1Q0M0amRPYzJNODRTSnhxTzBzRzdqY1UxSHFJVTloU3AvS3EwYnJLR3lGZjg4a016N3RmR1d0NUJnTkwySmQxTGVVZUFoSUgwdGhsMEh6RUdqRkNyZUk5dVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAyODUzCWZpbGU6TGl2ZUNoYXRIdWItMC4xMi4xLW1hY29zLWFybTY0LmFwcC50YXIuZ3oKUkx2QjNWcmptYXRBOCtMYWF0b3dTdVZVL2pJMUJoeEpiNVJSbjFWSVJlajNJK0J5Z0YxS00rUTZVaXBRY1Bxc1BkVVhSZ0paSGducVMwTndHU1ZVQlE9PQo=",
-      "url": "https://github.com/noir-552/livechat-hub-releases/releases/download/desktop-v0.12.1/LiveChatHub-0.12.1-macos-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTajBRVWg1Q0M0alNXM25pY3NtNlVyVmRkblo4anVEZ3Uyb0xlTDdSUHNydlA4em1GUmVlZUd1ZVlzVlZZYTQ3UHRGUEVSMXdvVTlJb2x3cnMvWXBKbVdYSXI1NXBGekE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM0NTY1CWZpbGU6TGl2ZUNoYXRIdWItMC4xMi4yLW1hY29zLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEyLjIKMFRHeWxQVDJ6bGFxeVEvTjBVN0Z1aHA5VEdKMzdjYzF0dW94dFRBWWZXR3hFeDVNMTl5VmtWb3h3S0NPQjBvdTh4b1lHbXVaUkNHSzM0R0lXaHBSRFE9PQo=",
+      "url": "https://github.com/noir-552/livechat-hub-releases/releases/download/desktop-v0.12.2/LiveChatHub-0.12.2-macos-arm64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTajBRVWg1Q0M0alpJaUpuemIrSzBHQkNYMlhiOElVWmYvQWIvdXkzaHVacmgxMHkrcm0yQ2hkZzdGdm1BeDc3dEMrU2RZcUljNHhjUHJya0gwTWF3MUNxaHYyRkU0SGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAzMTE1CWZpbGU6TGl2ZUNoYXQgSHViXzAuMTIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4xCnBWaGY5YjNmZDAwcVNxaWY2Vm9aYU05TXhUb3hHS2VsWCtNRS9CeE1yWndvODZZWUVjWldKdjlJOU9QcE14TDVIejJaN0QyUXNMS3VwMysxdVNpL0FBPT0K",
-      "url": "https://github.com/noir-552/livechat-hub-releases/releases/download/desktop-v0.12.1/LiveChatHub-0.12.1-windows-x64-setup.exe"
-    },
-    "linux-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTajBRVWg1Q0M0alU3Y1lFYzFyTDNTd21rYm1vMkhPN0l4eE1La3BpRnhGZXVCMzQ4K0hJZzY3UktkSmRzQityNWpTL3FNZDBzQzhWOWF5OUhzbGxLSnhQbENpQjBjZ0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAzMTY0CWZpbGU6TGl2ZUNoYXQgSHViXzAuMTIuMV9hYXJjaDY0LkFwcEltYWdlCXZlcnNpb246MC4xMi4xCjZiVnBPd1hrVXdmODFwTDRWSkxrZDBKYW1yNktJdVUrSDlLTlBQRUl4b3A0NUN3RjFGcW15VGs2dXdxNHlsdWdsalYxUEEyTDJ3bmRHOVIxSVJvNUNBPT0K",
-      "url": "https://github.com/noir-552/livechat-hub-releases/releases/download/desktop-v0.12.1/LiveChatHub-0.12.1-linux-arm64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTajBRVWg1Q0M0alFqV0FaR3VIazV1anlmTXdKZThDd3dtSXpaUzkvRGkxQzN4Y3NzeVhlekVBMG4zWlJjRUlLcVR5ajBOcWp2WEZlM2xBZmxpY1NnRFJ6S1R2MHR0Q2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM0NzQ1CWZpbGU6TGl2ZUNoYXQgSHViXzAuMTIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4yClNVVnFINC85dlA2RE9aZEVZOWEwaGxKMnFBMGU4aTdlQW5xeFhsVmpyVGFTeUJkVDlVQW1ORDZ1aGhTWllnekcrMUtSdUhxeHBXWW1IbXVYT3NZSERnPT0K",
+      "url": "https://github.com/noir-552/livechat-hub-releases/releases/download/desktop-v0.12.2/LiveChatHub-0.12.2-windows-x64-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTajBRVWg1Q0M0amN1QnB3M0NIcmhNdkJCKzRaYXNlQUtndi9MZ01MRWM4L0JqbFRyTmxJMllvRkxWVVVZWkExeVhCMzZmUCsvMzY5VjBWNDlubTFidWlDWUZ6YmFSMlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA0NTk1CWZpbGU6TGl2ZUNoYXQgSHViXzAuMTIuMV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMTIuMQpqenNDN3d1MVFGL2xQRmpBZlRlUXBXR3RJeFN6cnpydVRjK24vUldRZTR2emI1TllYRW5La3VYcHlGYWZaSytucXdxTzlLNTgxSVFkTkNRYzJZQnVDdz09Cg==",
-      "url": "https://github.com/noir-552/livechat-hub-releases/releases/download/desktop-v0.12.1/LiveChatHub-0.12.1-linux-x64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTajBRVWg1Q0M0alpISmIxamgyNmhPMStLamthS2lkdFlUdWg4SENBMWhLQWQrS203VmF2OEhPdEtCcElTOGR0RVFHNmRtQzBKSTNhQ0VVSHUvTlpySWQ1TDA1WVBtNmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM0NzY1CWZpbGU6TGl2ZUNoYXQgSHViXzAuMTIuMl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMTIuMgozYjR5RG04M2d3bWFMNzVnVnVvWGVHemNDQjhIL1I2MlNMb1drZXg2M0QwR2lFaVJaSUVMS3ZmR0VJQXJWQTVKTTZOcGZoT1JYbHhVMjhxZFQ1eHFEZz09Cg==",
+      "url": "https://github.com/noir-552/livechat-hub-releases/releases/download/desktop-v0.12.2/LiveChatHub-0.12.2-linux-x64.AppImage"
     }
   }
 }
